@@ -1,4 +1,4 @@
-# Haithm Bauozar
+# Haithm BA auozar
 
 **ASP.NET Core MVC developer based in Turkey. Open to junior and internship roles.**
 
